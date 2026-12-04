@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">জরুরি সেবা ও অ্যাপ</string>
+    <string name="app_full_title">বাংলাদেশ সরকারি জরুরি সেবা ও অ্যাপ</string>
+    <string name="app_subtitle">প্রয়োজনীয় সরকারি পোর্টাল ও সেবার তথ্য ডিরেক্টরি</string>
+    <string name="search_placeholder">সেবা খুঁজুন (যেমন: NID, Passport, Land, Result, BRTA)...</string>
+    <string name="clear_search">সার্চ মুছুন</string>
+    <string name="open_service">সেবা খুলুন ↗</string>
+    <string name="save_favorite">সেভ</string>
+    <string name="saved_favorite">সেভড</string>
+    <string name="guide_section_title">জরুরি সরকারি অনলাইন সেবা গ্রহণের সাধারণ নির্দেশিকা</string>
+    <string name="privacy_policy_title">গোপনীয়তা নীতি (Privacy Policy)</string>
+    <string name="disclaimer_title">দাবিত্যাগ (Disclaimer)</string>
+    <string name="ad_banner_top_label">বিজ্ঞাপন স্থান (AdMob / AdSense ব্যানার)</string>
+    <string name="ad_banner_bottom_label">তথ্য ও সহায়তা স্পন্সর ব্যানার (AdMob / AdSense)</string>
+    <string name="no_results_title">কোনো সেবা পাওয়া যায়নি</string>
+    <string name="no_results_subtitle">অনুগ্রহ করে অন্য কোনো বাংলা বা ইংরেজি শব্দ দিয়ে চেষ্টা করুন অথবা ফিল্টার পরিবর্তন করুন।</string>
+    <string name="no_favorites_title">এখনো কোনো সেবা সেভ করা হয়নি</string>
+    <string name="no_favorites_subtitle">প্রয়োজনীয় যেকোনো সেবার কার্ডে "সেভ" বাটনে ট্যাপ করলে সেটি এখানে দ্রুত পাওয়া যাবে।</string>
+    <string name="open_link_error">এই লিংকটি খোলার জন্য কোনো ব্রাউজার পাওয়া যায়নি।</string>
+    <string name="close">বন্ধ করুন</string>
+</resources>

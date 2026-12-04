@@ -1,0 +1,6 @@
+{
+  "name": "জরুরি সেবা ও অ্যাপ",
+  "description": "বাংলাদেশের প্রয়োজনীয় সরকারি ও জরুরি অনলাইন সেবা এবং অফিসিয়াল অ্যাপসমূহের ডিরেক্টরি।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
